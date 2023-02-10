@@ -28,4 +28,4 @@
 
 #### Defined in
 
-[proxyParser.ts:3](https://github.com/vladislav-puzyrev/proxy-string-parser/blob/6c35716/src/proxyParser.ts#L3)
+[proxyParser.ts:3](https://github.com/vladislav-puzyrev/proxy-string-parser/blob/79afcbc/src/proxyParser.ts#L3)
